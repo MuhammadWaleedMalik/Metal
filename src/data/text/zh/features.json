@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "企业级实时金属价格与货币转换 API",
+    "subtitle": "开发者为开发者打造。贵金属和工业金属现货价格的准确可靠来源。",
+    "description": "探索我们为无缝集成和高性能设计的功能。",
+    "cta": {
+      "text": "免费开始",
+      "to": "/get-started"
+    }
+  },
+  "features": [
+    {
+      "icon": "code",
+      "title": "专为开发者打造",
+      "description": "开发者友好的 API，包含详细文档、代码示例和易于理解的结构。"
+    },
+    {
+      "icon": "shield",
+      "title": "可信来源",
+      "description": "数据来源于领先的金融数据提供商、权威机构、交易所和银行，如 LBMA、LME、MCX。"
+    },
+    {
+      "icon": "rocket",
+      "title": "强大且可扩展",
+      "description": "高性能 API，保证可用性、可扩展性，毫秒级响应。"
+    },
+    {
+      "icon": "lock",
+      "title": "银行级安全",
+      "description": "使用银行级 256 位 SSL 加密确保连接安全。"
+    },
+    {
+      "icon": "dollar",
+      "title": "极致实惠",
+      "description": "前 100 次请求免费。高级计划每月仅 $1.49 起。"
+    },
+    {
+      "icon": "file",
+      "title": "直观 JSON API",
+      "description": "简单易用的 API，无论您是否是开发者，都能轻松集成。"
+    },
+    {
+      "icon": "history",
+      "title": "历史数据访问",
+      "description": "可访问 5 年以上贵金属历史价格数据，进行全面分析。"
+    },
+    {
+      "icon": "globe",
+      "title": "170+ 货币汇率",
+      "description": "实时获取 170+ 种货币的转换汇率，包括 GBP、EUR、JPY 等。"
+    },
+    {
+      "icon": "chart",
+      "title": "28+ 金属价格",
+      "description": "黄金、白银、铂金、钯金及 28+ 种贵金属和工业金属的实时现货价格。"
+    },
+    {
+      "icon": "headset",
+      "title": "专属支持",
+      "description": "以客户为先的支持团队随时为您提供帮助。"
+    },
+    {
+      "icon": "money",
+      "title": "退款保证",
+      "description": "15 天内取消即可获得全额退款，无需任何理由。"
+    },
+    {
+      "icon": "check",
+      "title": "最大 60 秒延迟",
+      "description": "企业级解决方案，最大 60 秒延迟，确保高度准确的实时数据。"
+    }
+  ],
+  "shopify": {
+    "title": "Shopify 实时黄金价格编辑器",
+    "subtitle": "使用我们为珠宝、金条和硬币 Shopify 网站提供的即用型解决方案，轻松在线销售贵金属产品。",
+    "features": [
+      {
+        "title": "实时价格更新",
+        "description": "根据现货市场价格自动更新所有产品价格"
+      },
+      {
+        "title": "基于公式的定价",
+        "description": "可定制公式系统，计算符合您需求的精确价格"
+      },
+      {
+        "title": "止损价格",
+        "description": "设置产品在市场下跌时的最低允许销售价格"
+      },
+      {
+        "title": "金属价格条",
+        "description": "在您的 Shopify 网站上展示黄金、白银和铂金价格"
+      }
+    ],
+    "price": "$15.99",
+    "trial": "包含 3 天免费试用",
+    "cta": {
+      "text": "免费试用 Shopify 应用",
+      "to": "/shopify-app"
+    }
+  }
+}

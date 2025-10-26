@@ -1,0 +1,30 @@
+{
+  "title": "Refund Policy",
+  "subtitle": "Our commitment to your satisfaction with Metals.Dev services",
+  "content": [
+    "At Metals.Dev, we stand behind our products and services with a straightforward refund policy designed to ensure your complete satisfaction.",
+    "Our goal is to provide high-value API solutions for real-time metal prices and currency conversions without any risk to you."
+  ],
+  "sections": [
+    {
+      "title": "Eligibility for Refunds",
+      "content": "You are eligible for a full refund on premium plans and subscriptions, including our API premium tiers starting from $1.49/month and the Shopify Live Gold Price Editor at $15.99/month, if you cancel within 15 days of your initial payment."
+    },
+    {
+      "title": "Refund Process",
+      "content": "To request a refund, simply cancel your subscription through your account dashboard or contact our dedicated support team. We process refunds automatically with no questions asked, ensuring you only pay for services that work perfectly for your needs."
+    },
+    {
+      "title": "Timelines",
+      "content": "Refunds are available within a 15-day window from the date of purchase. For our Shopify integration, enjoy 3 days of free trial with no commitment. Free API tier (first 100 requests/month) requires no payment, so no refunds apply."
+    },
+    {
+      "title": "Exclusions",
+      "content": "Refunds do not apply to the free tier or free trial periods, as no charges are incurred. Usage beyond quota limits or non-cancellation scenarios after the 15-day period are not eligible."
+    },
+    {
+      "title": "Contact Support",
+      "content": "Our customer-first support team is always available to assist with refund requests or any questions. Reach out via email at support@metals.dev or through our contact form for prompt resolution."
+    }
+  ]
+}

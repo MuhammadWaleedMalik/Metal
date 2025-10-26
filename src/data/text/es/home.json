@@ -1,0 +1,101 @@
+{
+  "page1": {
+    "title": "API en tiempo real de grado empresarial para precios de metales y conversión de divisas",
+    "subtitle": "Construido por desarrolladores para desarrolladores. Fuente precisa y confiable de precios spot de metales preciosos e industriales.",
+    "features": [
+      "Feed en vivo de precios spot de oro, plata, platino y paladio",
+      "Precios en tiempo real de las principales autoridades y mercados",
+      "Acceso a más de 5 años de precios históricos de metales preciosos",
+      "Más de 170 tipos de cambio de moneda",
+      "Documentación API detallada y estructura fácil de entender",
+      "Comienza gratis. No se requiere tarjeta de crédito"
+    ],
+    "cta1": {
+      "text": "Comienza gratis",
+      "to": "/get-started"
+    },
+    "cta2": {
+      "text": "Ver documentación",
+      "to": "/documentation"
+    }
+  },
+  "page2": {
+    "title": "¿Por qué Metals.Dev?",
+    "features": [
+      {
+        "icon": "code",
+        "title": "Construido para desarrolladores",
+        "description": "API amigable para desarrolladores con documentación detallada, ejemplos de código y estructura fácil de entender."
+      },
+      {
+        "icon": "shield",
+        "title": "Fuentes confiables",
+        "description": "Datos extraídos de proveedores financieros líderes, autoridades, bolsas y bancos."
+      },
+      {
+        "icon": "rocket",
+        "title": "Potente y escalable",
+        "description": "API de alto rendimiento con disponibilidad garantizada, escalabilidad y respuesta en milisegundos."
+      },
+      {
+        "icon": "lock",
+        "title": "Seguridad de nivel bancario",
+        "description": "Cifrado con SSL de 256 bits para conexiones seguras."
+      },
+      {
+        "icon": "dollar",
+        "title": "Extremadamente accesible",
+        "description": "Sin cargos para los primeros 100 requests al mes. Planes premium desde $1.49/mes."
+      },
+      {
+        "icon": "file",
+        "title": "API JSON intuitiva",
+        "description": "API fácil de usar hace que la integración sea más sencilla para cualquier caso de uso, desarrollador o no."
+      },
+      {
+        "icon": "headset",
+        "title": "Soporte dedicado",
+        "description": "Equipo de soporte centrado en el cliente siempre disponible y encantado de ayudarte."
+      },
+      {
+        "icon": "money",
+        "title": "Garantía de devolución del dinero",
+        "description": "Cancela dentro de 15 días y obtén un reembolso completo. Sin preguntas."
+      }
+    ]
+  },
+  "page3": {
+    "title": "Editor de precio del oro en vivo para Shopify",
+    "subtitle": "Vende productos de metales preciosos en línea fácilmente con nuestra solución lista para usar para sitios Shopify que venden joyería, lingotes y monedas.",
+    "cta": {
+      "text": "Prueba gratis la App de Shopify",
+      "to": "/shopify-app"
+    }
+  },
+  "page4": {
+    "title": "Preguntas frecuentes",
+    "subtitle": "Para asistencia, siempre puedes contactar con nuestro soporte. Pero aquí están las respuestas a preguntas comunes.",
+    "faqs": [
+      {
+        "question": "¿Qué es la API Metals.Dev?",
+        "answer": "La API Metals.Dev es una API de grado empresarial en tiempo real para precios de metales y conversión de divisas que proporciona precios spot precisos de metales preciosos y metálicos industriales desde fuentes confiables."
+      },
+      {
+        "question": "¿Puedo probar la API gratis sin tarjeta de crédito?",
+        "answer": "Sí, puedes comenzar gratis con 100 requests al mes sin proporcionar información de tarjeta de crédito."
+      },
+      {
+        "question": "¿Cómo funcionan las cuotas?",
+        "answer": "Cada plan viene con una cuota mensual de requests. El plan gratuito incluye 100 requests al mes, mientras los planes de pago ofrecen límites más altos desde 10 000 requests."
+      },
+      {
+        "question": "¿Qué sucede cuando se agota la cuota?",
+        "answer": "Cuando se agota tu cuota mensual, deberás actualizar tu plan o esperar hasta el siguiente ciclo de facturación. Te notificaremos antes de llegar al límite."
+      },
+      {
+        "question": "¿Puedo cambiar de plan (subir o bajar)?",
+        "answer": "Sí, puedes actualizar o degradar tu plan en cualquier momento. Los cambios entran en vigor de inmediato y se prorratean en consecuencia."
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Política de Reembolsos",
+  "subtitle": "Nuestro compromiso con su satisfacción en los servicios de Metals.Dev",
+  "content": [
+    "En Metals.Dev, respaldamos nuestros productos y servicios con una política de reembolso clara y directa diseñada para garantizar su completa satisfacción.",
+    "Nuestro objetivo es proporcionar soluciones API de alto valor para precios de metales en tiempo real y conversiones de moneda sin ningún riesgo para usted."
+  ],
+  "sections": [
+    {
+      "title": "Elegibilidad para Reembolsos",
+      "content": "Tiene derecho a un reembolso completo en planes premium y suscripciones, incluidos nuestros niveles premium de API desde $1.49/mes y el Editor de Precio de Oro en Vivo para Shopify a $15.99/mes, si cancela dentro de los 15 días posteriores a su pago inicial."
+    },
+    {
+      "title": "Proceso de Reembolso",
+      "content": "Para solicitar un reembolso, simplemente cancele su suscripción a través del panel de su cuenta o contacte a nuestro equipo de soporte dedicado. Procesamos los reembolsos automáticamente sin hacer preguntas, asegurando que solo pague por servicios que funcionen perfectamente para sus necesidades."
+    },
+    {
+      "title": "Plazos",
+      "content": "Los reembolsos están disponibles dentro de una ventana de 15 días desde la fecha de compra. Para nuestra integración con Shopify, disfrute de 3 días de prueba gratuita sin compromiso. El nivel gratuito de API (primeras 100 solicitudes/mes) no requiere pago, por lo que no aplica reembolso."
+    },
+    {
+      "title": "Exclusiones",
+      "content": "Los reembolsos no aplican al nivel gratuito o períodos de prueba gratuita, ya que no se incurre en cargos. El uso más allá de los límites de cuota o escenarios de no cancelación después de los 15 días no son elegibles."
+    },
+    {
+      "title": "Contacto con Soporte",
+      "content": "Nuestro equipo de soporte centrado en el cliente está siempre disponible para ayudar con solicitudes de reembolso o cualquier pregunta. Contáctenos por correo electrónico a support@metals.dev o a través de nuestro formulario de contacto para una resolución rápida."
+    }
+  ]
+}

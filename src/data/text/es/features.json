@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "API de Precios de Metales y Conversión de Moneda en Tiempo Real de Grado Empresarial",
+    "subtitle": "Creado por desarrolladores para desarrolladores. Fuente precisa y confiable de Precios Spot de Metales Preciosos e Industriales.",
+    "description": "Descubra nuestras funciones completas diseñadas para una integración fluida y alto rendimiento.",
+    "cta": {
+      "text": "Comenzar Gratis",
+      "to": "/get-started"
+    }
+  },
+  "features": [
+    {
+      "icon": "code",
+      "title": "Creado para Desarrolladores",
+      "description": "API amigable para desarrolladores con documentación detallada, ejemplos de código y estructura fácil de entender."
+    },
+    {
+      "icon": "shield",
+      "title": "Fuentes Confiables",
+      "description": "Datos obtenidos de principales proveedores de datos financieros, autoridades, bolsas y bancos como LBMA, LME, MCX."
+    },
+    {
+      "icon": "rocket",
+      "title": "Potente y Escalable",
+      "description": "API de alto rendimiento con disponibilidad garantizada, escalabilidad y respuesta en milisegundos."
+    },
+    {
+      "icon": "lock",
+      "title": "Seguridad de Nivel Bancario",
+      "description": "Encriptado con cifrado SSL de 256 bits de grado bancario para conexiones seguras."
+    },
+    {
+      "icon": "dollar",
+      "title": "Extremadamente Asequible",
+      "description": "Sin cargos por las primeras 100 solicitudes al mes. Planes premium desde $1.49/mes."
+    },
+    {
+      "icon": "file",
+      "title": "API JSON Intuitiva",
+      "description": "API fácil de usar que simplifica la integración para cualquier caso de uso, incluso si no es desarrollador."
+    },
+    {
+      "icon": "history",
+      "title": "Acceso a Datos Históricos",
+      "description": "Acceso a más de 5 años de precios históricos de metales preciosos para análisis completo."
+    },
+    {
+      "icon": "globe",
+      "title": "170+ Tasas de Moneda",
+      "description": "Tasas de conversión en tiempo real para más de 170 monedas incluyendo GBP, EUR, JPY y más."
+    },
+    {
+      "icon": "chart",
+      "title": "28+ Precios de Metales",
+      "description": "Precios spot en vivo para Oro, Plata, Platino, Paladio y 28+ metales preciosos e industriales."
+    },
+    {
+      "icon": "headset",
+      "title": "Soporte Dedicado",
+      "description": "Equipo de soporte centrado en el cliente siempre disponible para ayudarle."
+    },
+    {
+      "icon": "money",
+      "title": "Garantía de Reembolso",
+      "description": "Cancele dentro de 15 días y obtenga reembolso completo. Sin preguntas."
+    },
+    {
+      "icon": "check",
+      "title": "Retraso Máximo de 60 Segundos",
+      "description": "Solución de grado empresarial con retraso máximo de 60 segundos para datos en tiempo real altamente precisos."
+    }
+  ],
+  "shopify": {
+    "title": "Editor de Precio de Oro en Vivo para Shopify",
+    "subtitle": "Venda fácilmente productos de metales preciosos en línea con nuestra solución lista para usar para sitios web de Shopify que venden joyería, lingotes y monedas.",
+    "features": [
+      {
+        "title": "Actualizaciones de Precio en Vivo",
+        "description": "Actualiza automáticamente todos los precios de productos según los precios spot del mercado"
+      },
+      {
+        "title": "Precios Basados en Fórmulas",
+        "description": "Sistema de fórmulas personalizable para calcular precios según sus necesidades"
+      },
+      {
+        "title": "Precio de Pérdida por Detención",
+        "description": "Establezca el precio mínimo permitido para productos en caso de caída del mercado"
+      },
+      {
+        "title": "Barra de Precios de Metales",
+        "description": "Muestre los precios de Oro, Plata y Platino en su sitio web de Shopify"
+      }
+    ],
+    "price": "$15.99",
+    "trial": "Incluye 3 días de prueba gratuita",
+    "cta": {
+      "text": "Probar App de Shopify Gratis",
+      "to": "/shopify-app"
+    }
+  }
+}

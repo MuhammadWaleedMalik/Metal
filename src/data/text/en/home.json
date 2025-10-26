@@ -1,0 +1,101 @@
+{
+  "page1": {
+    "title": "Enterprise Grade Real-time Metal Price & Currency Conversion API",
+    "subtitle": "Built for developers by developers. Accurate & reliable source for Spot Prices of Precious & Industrial Metals.",
+    "features": [
+      "Live Feed of Gold, Silver, Platinum & Palladium Spot Prices",
+      "Real-time prices from leading Authorities & Markets",
+      "Access to 5+ years of Historical Precious Metal Prices",
+      "170+ Currency Conversion Rates",
+      "Detailed API documentation & straightforward structure",
+      "Get started for free. No credit card required"
+    ],
+    "cta1": {
+      "text": "Get Started Free",
+      "to": "/get-started"
+    },
+    "cta2": {
+      "text": "View Documentation",
+      "to": "/documentation"
+    }
+  },
+  "page2": {
+    "title": "Why Metals.Dev?",
+    "features": [
+      {
+        "icon": "code",
+        "title": "Built for Developers",
+        "description": "Developer friendly API with detailed documentation, code examples and easy to understand structure."
+      },
+      {
+        "icon": "shield",
+        "title": "Trusted Sources",
+        "description": "Data sourced from leading financial data providers, authorities, exchanges, and banks."
+      },
+      {
+        "icon": "rocket",
+        "title": "Powerful & Scalable",
+        "description": "High performance API with guaranteed availability, scalability and responds within milliseconds."
+      },
+      {
+        "icon": "lock",
+        "title": "Bank-Level Security",
+        "description": "Encrypted using bank-grade 256-bit SSL encryption for secure connections."
+      },
+      {
+        "icon": "dollar",
+        "title": "Extremely Affordable",
+        "description": "No charges for the first 100 requests per month. Premium plans starting from $1.49/month."
+      },
+      {
+        "icon": "file",
+        "title": "Intuitive JSON API",
+        "description": "Simple-to-use API makes integration easier for any use case, whether you're a developer or not."
+      },
+      {
+        "icon": "headset",
+        "title": "Dedicated Support",
+        "description": "Customer-first support team always available and happy to assist you."
+      },
+      {
+        "icon": "money",
+        "title": "Moneyback Guarantee",
+        "description": "Cancel within 15 days and get a full refund. No questions asked."
+      }
+    ]
+  },
+  "page3": {
+    "title": "Live Gold Price Editor for Shopify",
+    "subtitle": "Easily sell precious metal products online with our ready-made solution for Shopify websites selling jewelry, bullions & coins.",
+    "cta": {
+      "text": "Try Shopify App Free",
+      "to": "/shopify-app"
+    }
+  },
+  "page4": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "For assistance, you can always contact our support. But here are the answers to common questions.",
+    "faqs": [
+      {
+        "question": "What is Metals.Dev API?",
+        "answer": "Metals.Dev API is an enterprise-grade real-time metal price and currency conversion API that provides accurate spot prices for precious and industrial metals from trusted sources."
+      },
+      {
+        "question": "Can I try the API for free without a credit card?",
+        "answer": "Yes, you can get started for free with 100 requests per month without providing any credit card information."
+      },
+      {
+        "question": "How do quotas work?",
+        "answer": "Each plan comes with a monthly request quota. The free plan includes 100 requests per month, while paid plans offer higher limits starting from 10,000 requests."
+      },
+      {
+        "question": "What happens when the quota is exhausted?",
+        "answer": "When your monthly quota is exhausted, you'll need to upgrade your plan or wait until the next billing cycle. We'll notify you before you reach your limit."
+      },
+      {
+        "question": "Can I upgrade or downgrade my plan?",
+        "answer": "Yes, you can upgrade or downgrade your plan at any time. Changes take effect immediately and are prorated accordingly."
+      }
+    ]
+  }
+}

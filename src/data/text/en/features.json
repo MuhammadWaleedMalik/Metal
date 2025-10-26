@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Enterprise Grade Real-time Metal Price & Currency Conversion API",
+    "subtitle": "Built for developers by developers. Accurate & reliable source for Spot Prices of Precious & Industrial Metals.",
+    "description": "Discover our comprehensive features designed for seamless integration and high performance.",
+    "cta": {
+      "text": "Get Started Free",
+      "to": "/get-started"
+    }
+  },
+  "features": [
+    {
+      "icon": "code",
+      "title": "Built for Developers",
+      "description": "Developer friendly API with detailed documentation, code examples and easy to understand structure."
+    },
+    {
+      "icon": "shield",
+      "title": "Trusted Sources",
+      "description": "Data sourced from leading financial data providers, authorities, exchanges, and banks like LBMA, LME, MCX."
+    },
+    {
+      "icon": "rocket",
+      "title": "Powerful & Scalable",
+      "description": "High performance API with guaranteed availability, scalability and responds within milliseconds."
+    },
+    {
+      "icon": "lock",
+      "title": "Bank-Level Security",
+      "description": "Encrypted using bank-grade 256-bit SSL encryption for secure connections."
+    },
+    {
+      "icon": "dollar",
+      "title": "Extremely Affordable",
+      "description": "No charges for the first 100 requests per month. Premium plans starting from $1.49/month."
+    },
+    {
+      "icon": "file",
+      "title": "Intuitive JSON API",
+      "description": "Simple-to-use API makes integration easier for any use case, whether you're a developer or not."
+    },
+    {
+      "icon": "history",
+      "title": "Historical Data Access",
+      "description": "Access to 5+ years of historical precious metal prices for comprehensive analysis."
+    },
+    {
+      "icon": "globe",
+      "title": "170+ Currency Rates",
+      "description": "Real-time conversion rates for 170+ currencies including GBP, EUR, JPY and more."
+    },
+    {
+      "icon": "chart",
+      "title": "28+ Metal Prices",
+      "description": "Live spot prices for Gold, Silver, Platinum, Palladium and 28+ other precious & industrial metals."
+    },
+    {
+      "icon": "headset",
+      "title": "Dedicated Support",
+      "description": "Customer-first support team always available and happy to assist you."
+    },
+    {
+      "icon": "money",
+      "title": "Moneyback Guarantee",
+      "description": "Cancel within 15 days and get a full refund. No questions asked."
+    },
+    {
+      "icon": "check",
+      "title": "60-Second Delay Max",
+      "description": "Enterprise-grade solution with maximum 60-second delay for highly accurate real-time data."
+    }
+  ],
+  "shopify": {
+    "title": "Live Gold Price Editor for Shopify",
+    "subtitle": "Easily sell precious metal products online with our ready-made solution for Shopify websites selling jewelry, bullions & coins.",
+    "features": [
+      {
+        "title": "Live Price Updates",
+        "description": "Automatically update all product prices based on spot market prices"
+      },
+      {
+        "title": "Formula Based Pricing",
+        "description": "Customizable formula system to calculate prices to suit your needs"
+      },
+      {
+        "title": "Stop Loss Price",
+        "description": "Set the lowest allowed price for products in case the market drops"
+      },
+      {
+        "title": "Metal Price Bar",
+        "description": "Showcase Gold, Silver and Platinum prices on your Shopify website"
+      }
+    ],
+    "price": "$15.99",
+    "trial": "3 days free trial included",
+    "cta": {
+      "text": "Try Shopify App Free",
+      "to": "/shopify-app"
+    }
+  }
+}
