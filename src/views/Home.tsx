@@ -72,7 +72,7 @@ const Home: React.FC = () => {
   const defaultContent = languageMap.en as HomeContent;
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
 
-  const pageContent = useMemo(() => {
+  const pageContent = useMemo<HomeContent>(() => {
     return languageMap[currentLanguage?.code as keyof typeof languageMap] || defaultContent;
   }, [currentLanguage?.code]);
 

@@ -256,12 +256,12 @@ const APIPage: React.FC = () => {
   const [showApiKey, setShowApiKey] = useState(false);
   const [copied, setCopied] = useState(false);
   const [selectedAPI, setSelectedAPI] = useState(mockAPIs[0]);
-  const [testParams, setTestParams] = useState({});
+  const [testParams, setTestParams] = useState<Record<string, string>>({});
   const [testHeaders, setTestHeaders] = useState({});
   const [testBody, setTestBody] = useState('');
   const [testResponse, setTestResponse] = useState('');
   const [loading, setLoading] = useState(false);
-  const [expandedSections, setExpandedSections] = useState({
+  const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({
     parameters: true,
     headers: false,
     body: false,
